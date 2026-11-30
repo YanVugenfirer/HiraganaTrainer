@@ -1,0 +1,305 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2135A5DC89A7EDBB9EA2C9D4 /* ChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58FD5333399411D8A4F05749 /* ChartView.swift */; };
+		4CE6C2B15793E067ED639BE9 /* DailyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E417CA56B0A8EFFBF8B8B46 /* DailyView.swift */; };
+		490FBD63434D0BBB0FA799BF /* HiraganaTrainerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD090213B76BEC8B6613E0D2 /* HiraganaTrainerApp.swift */; };
+		F50969DAC4AD6C2A0C1E9F11 /* KanaData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187B0476E192EDC8AA16E606 /* KanaData.swift */; };
+		F98BDC7C6C8263C74E42B394 /* LetterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650CBEE12851A1E257C0D3C6 /* LetterView.swift */; };
+		8E0FDADA2774F38DB24F14EF /* PathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC05445991E34B6FA1555C95 /* PathView.swift */; };
+		FA9AA5834A4EC3CA96A80CBA /* ProgressScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC6AC4A041E599CD8C0D4C4 /* ProgressScreen.swift */; };
+		B87171FEA1AE555347DE7B21 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7E097CB7EB7D4A68B67B8CC /* ProgressStore.swift */; };
+		591712A3364B8479E6A4DCD1 /* Quiz.swift in Sources */ = {isa = PBXBuildFile; fileRef = 952850F9639F64C3DB458DF6 /* Quiz.swift */; };
+		45273A55C798A5DC8CD600D8 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 801DA2876A8AB436A944B203 /* QuizView.swift */; };
+		C86905E8008A31A30DD412D3 /* Strokes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11FA2769DC6FC68315C1DC78 /* Strokes.swift */; };
+		A55376DB9A850FBEC27D5DCD /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E5D15B542CECD5967F2F27 /* Theme.swift */; };
+		A08EF6FB388F1D13076BB467 /* TraceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF5A3ED62BFC06695655D968 /* TraceView.swift */; };
+		121B2F4179DFD18DB91D6010 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 42D35BC73752536E532BE199 /* Assets.xcassets */; };
+		4E94FDCD37B23F3F729A2846 /* strokes.json in Resources */ = {isa = PBXBuildFile; fileRef = 86224D65C046756E6A516D73 /* strokes.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F5BF48AA40CAD7891EB709FC /* HiraganaTrainer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HiraganaTrainer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		58FD5333399411D8A4F05749 /* ChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartView.swift; sourceTree = "<group>"; };
+		4E417CA56B0A8EFFBF8B8B46 /* DailyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyView.swift; sourceTree = "<group>"; };
+		DD090213B76BEC8B6613E0D2 /* HiraganaTrainerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiraganaTrainerApp.swift; sourceTree = "<group>"; };
+		187B0476E192EDC8AA16E606 /* KanaData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KanaData.swift; sourceTree = "<group>"; };
+		650CBEE12851A1E257C0D3C6 /* LetterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LetterView.swift; sourceTree = "<group>"; };
+		CC05445991E34B6FA1555C95 /* PathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathView.swift; sourceTree = "<group>"; };
+		CBC6AC4A041E599CD8C0D4C4 /* ProgressScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressScreen.swift; sourceTree = "<group>"; };
+		C7E097CB7EB7D4A68B67B8CC /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		952850F9639F64C3DB458DF6 /* Quiz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quiz.swift; sourceTree = "<group>"; };
+		801DA2876A8AB436A944B203 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		11FA2769DC6FC68315C1DC78 /* Strokes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strokes.swift; sourceTree = "<group>"; };
+		72E5D15B542CECD5967F2F27 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		FF5A3ED62BFC06695655D968 /* TraceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraceView.swift; sourceTree = "<group>"; };
+		42D35BC73752536E532BE199 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		86224D65C046756E6A516D73 /* strokes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = strokes.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				D8DBA3F9900DD17689CA0C4D /* HiraganaTrainer */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* HiraganaTrainer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8DBA3F9900DD17689CA0C4D /* HiraganaTrainer */ = {
+			isa = PBXGroup;
+			children = (
+				58FD5333399411D8A4F05749 /* ChartView.swift */,
+				4E417CA56B0A8EFFBF8B8B46 /* DailyView.swift */,
+				DD090213B76BEC8B6613E0D2 /* HiraganaTrainerApp.swift */,
+				187B0476E192EDC8AA16E606 /* KanaData.swift */,
+				650CBEE12851A1E257C0D3C6 /* LetterView.swift */,
+				CC05445991E34B6FA1555C95 /* PathView.swift */,
+				CBC6AC4A041E599CD8C0D4C4 /* ProgressScreen.swift */,
+				C7E097CB7EB7D4A68B67B8CC /* ProgressStore.swift */,
+				952850F9639F64C3DB458DF6 /* Quiz.swift */,
+				801DA2876A8AB436A944B203 /* QuizView.swift */,
+				11FA2769DC6FC68315C1DC78 /* Strokes.swift */,
+				72E5D15B542CECD5967F2F27 /* Theme.swift */,
+				FF5A3ED62BFC06695655D968 /* TraceView.swift */,
+				42D35BC73752536E532BE199 /* Assets.xcassets */,
+				86224D65C046756E6A516D73 /* strokes.json */,
+			);
+			path = HiraganaTrainer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* HiraganaTrainer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A153A96C3699897E682490A /* Build configuration list for PBXNativeTarget "HiraganaTrainer" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				55B558C7EF820E6E00E5993B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HiraganaTrainer;
+			productName = HiraganaTrainer;
+			productReference = F5BF48AA40CAD7891EB709FC /* HiraganaTrainer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 01076EBF22530E406F54B419 /* Build configuration list for PBXProject "HiraganaTrainer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* HiraganaTrainer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				121B2F4179DFD18DB91D6010 /* Assets.xcassets in Resources */,
+				4E94FDCD37B23F3F729A2846 /* strokes.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2135A5DC89A7EDBB9EA2C9D4 /* ChartView.swift in Sources */,
+				4CE6C2B15793E067ED639BE9 /* DailyView.swift in Sources */,
+				490FBD63434D0BBB0FA799BF /* HiraganaTrainerApp.swift in Sources */,
+				F50969DAC4AD6C2A0C1E9F11 /* KanaData.swift in Sources */,
+				F98BDC7C6C8263C74E42B394 /* LetterView.swift in Sources */,
+				8E0FDADA2774F38DB24F14EF /* PathView.swift in Sources */,
+				FA9AA5834A4EC3CA96A80CBA /* ProgressScreen.swift in Sources */,
+				B87171FEA1AE555347DE7B21 /* ProgressStore.swift in Sources */,
+				591712A3364B8479E6A4DCD1 /* Quiz.swift in Sources */,
+				45273A55C798A5DC8CD600D8 /* QuizView.swift in Sources */,
+				C86905E8008A31A30DD412D3 /* Strokes.swift in Sources */,
+				A55376DB9A850FBEC27D5DCD /* Theme.swift in Sources */,
+				A08EF6FB388F1D13076BB467 /* TraceView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6F0B85FC643AF9C218F627EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1B05A9D10F61E514E88AF240 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E67DED621DA82404399DCDC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Hiragana;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.HiraganaTrainer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8951287761002419191396D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Hiragana;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.HiraganaTrainer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01076EBF22530E406F54B419 /* Build configuration list for PBXProject "HiraganaTrainer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F0B85FC643AF9C218F627EA /* Debug */,
+				1B05A9D10F61E514E88AF240 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A153A96C3699897E682490A /* Build configuration list for PBXNativeTarget "HiraganaTrainer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E67DED621DA82404399DCDC1 /* Debug */,
+				8951287761002419191396D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
